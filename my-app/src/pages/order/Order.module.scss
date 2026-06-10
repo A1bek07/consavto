@@ -1,0 +1,73 @@
+#order {
+  .order_tema {
+    h1 {
+      color: black;
+      font-size: 33px;
+      text-align: center;
+      margin-top: 30px;
+    }
+  }
+  .order {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    .list {
+      padding: 20px;
+      width: 1090px;
+      height: 190px;
+      background-color: white;
+      border-radius: 10px;
+      .ord {
+        display: flex;
+        justify-content: space-between;
+
+        .btn {
+          button {
+          }
+
+          button {
+            width: 200px;
+            height: 50px;
+            font-size: 20px;
+            bottom: none;
+            background-color: red;
+            color: white;
+          }
+          .count {
+            margin-top: 20px;
+            width: 100%;
+            max-width: 200px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            button {
+              width: 60px;
+              height: 40px;
+              border-radius: 10px;
+              color: black;
+              background-color: orange;
+              border: none;
+            }
+          }
+        }
+        img {
+          width: 230px;
+          height: 150px;
+          object-fit: cover;
+          border-radius: 10px;
+        }
+        h3 {
+          color: black;
+          font-size: 36px;
+          font-weight: 500;
+        }
+        h4 {
+          color: black;
+          font-size: 27px;
+          font-weight: 500;
+        }
+      }
+    }
+  }
+}
